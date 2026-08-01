@@ -72,14 +72,6 @@ current: AWS, OCI, Huawei Cloud
 </tr>
 </table>
 
----
-
-### GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=david-wagih&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-
 </div>
 
 ---
