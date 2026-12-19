@@ -79,7 +79,7 @@ certified: AWS Solutions Architect – Associate
 </td>
 </tr>
 <tr>
-<td><b>Monitoring</b></td>
+<td><b>Observability</b></td>
 <td>
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
